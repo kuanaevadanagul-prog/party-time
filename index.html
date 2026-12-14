@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Party Time — всё для ярких праздников: шары, подарки, декор и праздничные аксессуары.">
+    <title>Party Time — Всё для праздника</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="#" class="logo">Party<span>Time</span><i>✦</i></a>
+
+    <nav class="navigation">
+        <a href="#home">Главная</a>
+        <a href="#categories">Категории</a>
+        <a href="#products">Каталог</a>
+        <a href="#about">О магазине</a>
+    </nav>
+
+    <div class="header-actions">
+        <button class="cart-button" id="openCart">
+            ♡ Корзина <span id="cartCount">0</span>
+        </button>
+    </div>
+</header>
+
+<main>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="eyebrow">MAKE EVERY MOMENT SPECIAL</span>
+            <h1>Праздник начинается <em>здесь!</em></h1>
+            <p>Всё для незабываемых событий — от воздушных шаров до стильного декора. Создавайте красивые моменты вместе с Party Time.</p>
+            <a href="#products" class="primary-button">Выбрать товары <span>→</span></a>
+            <div class="hero-note">✦ Идеи для праздника в каждом заказе</div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=1100&auto=format&fit=crop&q=85" alt="Праздничные воздушные шары и декор">
+            <div class="image-label">CELEBRATE THE MOMENT ✦</div>
+        </div>
+    </section>
+
+    <section class="benefits">
+        <div>✦ Большой выбор декора</div>
+        <div>✦ Идеи для любого события</div>
+        <div>✦ Удобный выбор онлайн</div>
+    </section>
+
+    <section class="section categories-section" id="categories">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">FIND YOUR INSPIRATION</span>
+                <h2>Создаём атмосферу</h2>
+            </div>
+            <p>Всё необходимое, чтобы ваш особенный день стал ещё ярче.</p>
+        </div>
+
+        <div class="category-grid">
+            <a href="#products" class="category-card" data-category="balloons">
+                <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=700&auto=format&fit=crop&q=80" alt="Праздничные шары">
+                <span>Воздушные шары</span>
+                <b>Смотреть →</b>
+            </a>
+            <a href="#products" class="category-card" data-category="decor">
+                <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?w=700&auto=format&fit=crop&q=80" alt="Праздничный декор">
+                <span>Декор и украшения</span>
+                <b>Смотреть →</b>
+            </a>
+            <a href="#products" class="category-card" data-category="gifts">
+                <img src="https://images.unsplash.com/photo-1513883049090-d0b7439799bf?w=700&auto=format&fit=crop&q=80" alt="Подарочные коробки">
+                <span>Подарки и упаковка</span>
+                <b>Смотреть →</b>
+            </a>
+        </div>
+    </section>
+
+    <section class="section products-section" id="products">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">OUR COLLECTION</span>
+                <h2>Популярные товары</h2>
+            </div>
+            <p>Выбирайте детали, из которых складывается праздник.</p>
+        </div>
+
+        <div class="catalog-tools">
+            <div class="filters">
+                <button class="filter-button active" data-filter="all">Все товары</button>
+                <button class="filter-button" data-filter="balloons">Шары</button>
+                <button class="filter-button" data-filter="decor">Декор</button>
+                <button class="filter-button" data-filter="gifts">Подарки</button>
+            </div>
+            <input type="search" id="searchInput" placeholder="Поиск товаров...">
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="promo" id="about">
+        <div class="promo-image">
+            <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=1000&auto=format&fit=crop&q=85" alt="Красивое праздничное оформление">
+        </div>
+        <div class="promo-content">
+            <span class="eyebrow">LITTLE DETAILS, BIG MEMORIES</span>
+            <h2>Каждый праздник заслуживает быть особенным</h2>
+            <p>День рождения, семейный праздник или особенная дата — мы собрали всё необходимое, чтобы вам было проще создавать атмосферу радости.</p>
+            <a href="#products" class="primary-button">Перейти в каталог →</a>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <a href="#" class="logo">Party<span>Time</span><i>✦</i></a>
+    <p>Создаём настроение для ваших особенных моментов.</p>
+    <small>© 2026 Party Time. Учебный интернет-магазин.</small>
+</footer>
+
+<div class="cart-overlay" id="cartOverlay">
+    <div class="cart-panel">
+        <div class="cart-header">
+            <h2>Ваша корзина</h2>
+            <button id="closeCart" class="close-button" aria-label="Закрыть">×</button>
+        </div>
+        <div id="cartItems" class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total">Итого: <strong id="cartTotal">0 ₸</strong></div>
+            <button id="checkoutButton" class="primary-button checkout-button">Оформить заказ</button>
+            <p class="cart-hint">Демонстрационная версия магазина</p>
+        </div>
+    </div>
+</div>
+
+<div class="checkout-overlay" id="checkoutOverlay">
+    <form class="checkout-form" id="checkoutForm">
+        <button type="button" class="close-button checkout-close" id="closeCheckout">×</button>
+        <h2>Оформление заказа</h2>
+        <p>Заполните данные для демонстрации оформления заказа.</p>
+        <label>Ваше имя
+            <input type="text" id="customerName" required placeholder="Например, Анна">
+        </label>
+        <label>Номер телефона
+            <input type="tel" id="customerPhone" required placeholder="+7 700 000 00 00">
+        </label>
+        <button type="submit" class="primary-button">Подтвердить заказ</button>
+        <p id="checkoutMessage" class="checkout-message"></p>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
